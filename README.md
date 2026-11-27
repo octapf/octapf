@@ -1,6 +1,9 @@
 <div align="center">
 
-<h1 align="center">Senior Full Stack & AI Engineer · React & TypeScript</h1>
+<h1 align="center">Senior Full Stack & AI Engineer</h1>
+
+<p align="center"><strong>React · TypeScript · Next.js · Node.js · Python/FastAPI · LLM apps (Claude API)</strong><br />
+Open to remote contract (B2B) and full-time roles · US, Europe and Argentina</p>
 
 <p align="center">
 <a target="_blank" rel="noopener noreferrer" href="mailto:frangipani.octavio@gmail.com"><img src="https://img.shields.io/badge/Email-frangipani.octavio%40gmail.com-6a67f3?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e293b" alt="Email" /></a><br />
@@ -9,6 +12,7 @@
 <a target="_blank" rel="noopener noreferrer" href="https://wa.me/34722696514"><img src="https://img.shields.io/badge/WhatsApp%20ES-%2B34%20722%20696%20514-6a67f3?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1e293b" alt="WhatsApp Spain" /></a><br />
 <a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Buenos%20Aires%2C%20Argentina"><img src="https://img.shields.io/badge/CITY-Buenos%20Aires%2C%20Argentina%20%C2%B7%20Remote%20(GMT--3)-6a67f3?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=1e293b" alt="City: Buenos Aires, Argentina · Remote (GMT-3)" /></a><br />
 <a target="_blank" rel="noopener noreferrer" href="https://www.miralab.ar/es"><img src="https://img.shields.io/badge/MIRALAB-Portfolio-6a67f3?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=1e293b" alt="MIRALAB portfolio" /></a><br />
+<a target="_blank" rel="noopener noreferrer" href="https://octapf.github.io/cv-web/en/cv/"><img src="https://img.shields.io/badge/CV-English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Italiano-6a67f3?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=1e293b" alt="CV" /></a><br />
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf"><img src="https://img.shields.io/badge/GitHub-%40octapf-6a67f3?style=for-the-badge&logo=github&logoColor=white&labelColor=1e293b" alt="GitHub" /></a>
 </p>
 
@@ -16,21 +20,22 @@
 
 ## About
 
-Senior Full Stack & AI Engineer based in **Buenos Aires** (remote, **GMT-3** with full US overlap; previously Barcelona) with **5+ years** of experience and a strong **frontend** focus on **React**, **TypeScript** and **Next.js**. Most recently I built an **AI platform for incident investigation** at **Datadope**, working across the **Next.js** frontend and the **Python / FastAPI / PostgreSQL** backend: real-time UIs over **WebSockets**, security, performance and accessibility. Before that I scaled **enterprise SPAs** with **Webpack Module Federation** and shared component libraries. I care about **TDD**, **clean code**, **WCAG accessibility** and turning **Figma** into pixel-perfect UIs, and I ship with **CI/CD**, **Playwright**, **Jest** and **Cypress** using **AI-assisted workflows**.
+Senior Full Stack & AI Engineer based in **Buenos Aires** (remote, **GMT-3**: full overlap with US business hours and morning overlap with Europe) with **5+ years** building production web and mobile products with **React**, **TypeScript** and **Next.js**, on **Python / FastAPI** and **Node.js** backends. Most recently I built **IOMETRICS SmartOps®**, an **AI platform for incident investigation** at **Datadope**: real-time UIs over **WebSockets**, security, performance and accessibility, with **110+ merged MRs**. Before that I architected a **microfrontend system** for **Zara/Inditex** at Minsait and sped up feature delivery by **25%** with AI-assisted development. As founder of **Miralab** I ship **LLM**-powered products end to end: the **Changa** WhatsApp assistant runs on the **Claude API** with tool use and is measured with evals (**98.5%** accuracy on 68 test cases at ~US$0.0002 per message). Strong on testing (**TDD**, **Playwright**, **Cypress**), code review and **agent-assisted development** (Claude Code, Cursor).
 
-**EU citizen** (Italian passport) · **Open to remote contract and full-time roles.**
+**EU citizen** · **Open to remote contract (B2B) and full-time roles** · US, Europe and Argentina · <a target="_blank" rel="noopener noreferrer" href="https://octapf.github.io/cv-web/en/cv/">Full CV</a>
 
 ## Experience
 
 **Full Stack Developer · Datadope** — May 2026 – Nov 2026 · Buenos Aires (remote)<br />
-Built **IOMETRICS SmartOps®**, an AI platform that helps operations teams investigate incidents with a human always in the loop. Operator console, real-time updates, password and session security, automated alert investigation and accessibility. Helped reshape the team's workflow for **AI-assisted development**: larger end-to-end tasks instead of small Jira tickets, bigger MRs with automated and agent-based reviews, and a rethink of cross-team sync.<br />
-<sub>Next.js · React · TypeScript · Python · FastAPI · PostgreSQL · WebSockets · Playwright</sub>
+Built **IOMETRICS SmartOps®**, an AI platform that helps operations teams investigate incidents with a human always in the loop. Shipped **110+ merged MRs** across frontend and backend: automated alert investigation, reliable real-time updates over WebSockets, hardened authentication (password policies, session control, SAML), a redesigned operator console, performance and accessibility (WCAG 2.2 AA). Helped reshape the team's process around **AI-assisted development**: larger end-to-end tasks, agent-based code reviews and leaner cross-team sync.<br />
+<sub>Next.js · React · TypeScript · Python · FastAPI · PostgreSQL · WebSockets · Playwright · Vitest · pytest</sub>
 
 **Founder · Full Stack & AI Engineer · MIRALAB** (self-employed) — Dec 2025 – Present · Buenos Aires (remote)<br />
-My own digital engineering studio: web and mobile apps, AI-powered solutions and consulting. Built **Matchpoint** (Android, Expo / React Native), **Matchpoint Web** (Next.js), **Changa** (Expo + Next.js + Supabase, with a Claude-powered WhatsApp assistant) and the **Miralab app** (Android, Expo, with an AI assistant behind a Next.js API).
+Software and AI studio that designs, builds and ships custom products end to end: web, mobile and applied AI. **Changa** (app for tradespeople with a WhatsApp assistant on the Claude API; 68-case eval suite, **98.5%** accuracy with Claude Haiku), **Miralab Atiende** (AI assistant that answers a business's customers on WhatsApp, Instagram and Facebook), **Rize** (calisthenics app with an AI coach), **Matchpoint** (beach-volleyball tournaments, on Google Play) and **Tierradentro Cimarrón** (multiplayer online RPG for web, desktop and Android).<br />
+<sub>Claude API · Expo · React Native · TypeScript · Next.js · Supabase · Node.js · WebSockets · Phaser · Twilio</sub>
 
 **Software Engineer · Minsait** — Feb 2024 – Feb 2026 · Barcelona (remote)<br />
-Microfrontend system with **Webpack Module Federation** for Zara/Inditex; **Next.js** dashboards for stock KPIs with **Zustand**, **TanStack Query** and **GraphQL**; **+25% faster feature delivery** after introducing AI-assisted development (GitHub Copilot); TDD and E2E testing with **Cypress**.
+Microfrontend system with **Webpack Module Federation** for Zara/Inditex; **Next.js** dashboards for stock KPIs with **Redux**, **Zustand** and **TanStack Query**; **+25% faster feature delivery** after introducing AI-assisted development (GitHub Copilot); TDD and E2E testing with **Cypress**.
 
 **Full Stack Developer · Urbany Hostels** — Feb 2023 – Feb 2024 · Barcelona<br />
 SaaS products and **Stripe / PayPal** integrations to improve booking conversion; backend services and custom React hooks.
@@ -41,7 +46,7 @@ REST APIs with **Node.js**, SQL and **MongoDB**; **React / Redux** in Scrum team
 **Full Stack Developer · Letizia** (freelance) — Feb 2021 – Jan 2022<br />
 Payment flows with **PayPal** and **Mercado Pago**, OTP and secure authentication.
 
-<sub>Earlier: Head of Photography at Sodimac (2013 – 2019): e-commerce content pipelines and landing pages.</sub>
+<sub>Earlier: Head of Photography at Sodimac (2013 – 2019): content pipelines for a 47k+ SKU catalog and e-commerce landing pages.</sub>
 
 ## Technologies
 
@@ -100,9 +105,9 @@ Android app (Google Play) for **beach volleyball** tournaments — invites, two-
   </a>
 </div>
 
-Calisthenics training app focused on **performance**, modern **UX**, and full-stack integration.
+Calisthenics app with an **AI coach** on the Claude API: opens straight into today's workout, with an adaptive plan, progressions and live sessions. In closed testing on Google Play.
 
-**Stack:** Expo · React Native · TypeScript · MongoDB
+**Stack:** Claude API · Expo · React Native · TypeScript · Next.js · Supabase
 
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/rize-mobile">Repository</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.miralab.ar/es">Studio</a>
 
