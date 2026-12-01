@@ -20,7 +20,7 @@ Open to remote contract (B2B) and full-time roles · US, Europe and Argentina</p
 
 ## About
 
-Senior Full Stack & AI Engineer based in **Buenos Aires** (remote, **GMT-3**: full overlap with US business hours and morning overlap with Europe) with **5+ years** building production web and mobile products with **React**, **TypeScript** and **Next.js**, on **Python / FastAPI** and **Node.js** backends. Most recently I built **IOMETRICS SmartOps®**, an **AI platform for incident investigation** at **Datadope**: real-time UIs over **WebSockets**, security, performance and accessibility, with **110+ merged MRs**. Before that I architected a **microfrontend system** for **Zara/Inditex** at Minsait and sped up feature delivery by **25%** with AI-assisted development. As founder of **Miralab** I ship **LLM**-powered products end to end: the **Changa** WhatsApp assistant runs on the **Claude API** with tool use and is measured with evals (**98.5%** accuracy on 68 test cases at ~US$0.0002 per message). Strong on testing (**TDD**, **Playwright**, **Cypress**), code review and **agent-assisted development** (Claude Code, Cursor).
+Senior Full Stack & AI Engineer based in **Buenos Aires** (remote, **GMT-3**: full overlap with US business hours and morning overlap with Europe) with **5+ years** building production web and mobile products with **React**, **TypeScript** and **Next.js**, on **Python / FastAPI** and **Node.js** backends. Most recently I built **IOMETRICS SmartOps®**, an **AI platform for incident investigation** at **Datadope**: real-time UIs over **WebSockets**, security, performance and accessibility, with **110+ merged MRs**. Before that I architected a **microfrontend system** for **Zara/Inditex** at Minsait and sped up feature delivery by **25%** with AI-assisted development. I ship **LLM**-powered products end to end, at **Miralab** (the studio I founded) and in my own projects: the **Changa** WhatsApp assistant runs on the **Claude API** with tool use and is measured with evals (**98.5%** accuracy on 68 test cases at ~US$0.0002 per message). Strong on testing (**TDD**, **Playwright**, **Cypress**), code review and **agent-assisted development** (Claude Code, Cursor).
 
 **EU citizen** · **Open to remote contract (B2B) and full-time roles** · US, Europe and Argentina · <a target="_blank" rel="noopener noreferrer" href="https://octapf.github.io/cv-web/en/cv/">Full CV</a>
 
@@ -31,7 +31,7 @@ Built **IOMETRICS SmartOps®**, an AI platform that helps operations teams inves
 <sub>Next.js · React · TypeScript · Python · FastAPI · PostgreSQL · WebSockets · Playwright · Vitest · pytest</sub>
 
 **Founder · Full Stack & AI Engineer · MIRALAB** (self-employed) — Dec 2025 – Present · Buenos Aires (remote)<br />
-Software and AI studio that designs, builds and ships custom products end to end: web, mobile and applied AI. **Changa** (app for tradespeople with a WhatsApp assistant on the Claude API; 68-case eval suite, **98.5%** accuracy with Claude Haiku), **Miralab Atiende** (AI assistant that answers a business's customers on WhatsApp, Instagram and Facebook), **Rize** (calisthenics app with an AI coach), **Matchpoint** (beach-volleyball tournaments, on Google Play) and **Tierradentro Cimarrón** (multiplayer online RPG for web, desktop and Android).<br />
+Software and AI studio that designs, builds and ships custom products end to end: web, mobile and applied AI. **Miralab Atiende** (AI assistant that answers a business's customers on WhatsApp, Instagram and Facebook) and **Tierradentro Cimarrón** (multiplayer online RPG for web, desktop and Android).<br />
 <sub>Claude API · Expo · React Native · TypeScript · Next.js · Supabase · Node.js · WebSockets · Phaser · Twilio</sub>
 
 **Software Engineer · Minsait** — Feb 2024 – Feb 2026 · Barcelona (remote)<br />
@@ -73,6 +73,46 @@ Payment flows with **PayPal** and **Mercado Pago**, OTP and secure authenticatio
   <img src="https://img.shields.io/badge/Microfrontends-222b3c?style=flat&logo=javascript&logoColor=white" alt="Microfrontends" />
 </p>
 
+## Personal projects
+
+Apps of my own, designed, built and shipped independently.
+
+### Changa
+
+AI **WhatsApp assistant for tradespeople** on the **Claude API** (tool use): drafts quotes and checks the schedule, on top of quotes, agenda and client records. **98.5%** accuracy on a 68-case eval suite at ~US$0.0002 per message, with a rule-based fallback. In closed testing on Google Play.
+
+**Stack:** Claude API · Expo · React Native · TypeScript · Next.js · Supabase (Postgres, RLS)
+
+<a target="_blank" rel="noopener noreferrer" href="https://changa.frangipani.dev">Website</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/changa">Repository</a>
+
+### Matchpoint
+
+<div align="center">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint">
+    <img src="public/matchpoint-og-v2.jpg" alt="Matchpoint — beach volleyball tournaments" width="800" />
+  </a>
+</div>
+
+Android app (Google Play) for **beach volleyball** tournaments — invites, two-person teams, divisions, live results — plus a public **Next.js** web viewer.
+
+**Stack:** Expo · React Native · TypeScript · Next.js · MongoDB
+
+<a target="_blank" rel="noopener noreferrer" href="https://matchpoint.frangipani.dev">Website</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint">Mobile repo</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint-web">Web repo</a>
+
+### Rize
+
+<div align="center">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/rize">
+    <img src="public/rize-og.jpg" alt="Rize — calisthenics app with an AI coach" width="800" />
+  </a>
+</div>
+
+Calisthenics app with an **AI coach** on the Claude API: opens straight into today's workout, with an adaptive plan, progressions and live sessions. In closed testing on Google Play.
+
+**Stack:** Claude API · Expo · React Native · TypeScript · Next.js · Supabase
+
+<a target="_blank" rel="noopener noreferrer" href="https://rize.frangipani.dev">Website</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/rize">Repository</a>
+
 <div align="center">
 
 ## MIRALAB — Digital studio & portfolio
@@ -85,36 +125,10 @@ Payment flows with **PayPal** and **Mercado Pago**, OTP and secure authenticatio
 
 </div>
 
-## Featured projects
-
-<div align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint">
-    <img src="public/matchpoint-og-v2.jpg" alt="Matchpoint — beach volleyball tournaments" width="800" />
-  </a>
-</div>
-
-Android app (Google Play) for **beach volleyball** tournaments — invites, two-person teams, divisions, live results — plus a public **Next.js** web viewer.
-
-**Stack:** Expo · React Native · TypeScript · Next.js · MongoDB
-
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint">Mobile repo</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint-web">Web repo</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.miralab.ar/es">Studio</a>
-
-<div align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/rize-mobile">
-    <img src="public/rize-og.jpg" alt="Calisthenics training app" width="800" />
-  </a>
-</div>
-
-Calisthenics app with an **AI coach** on the Claude API: opens straight into today's workout, with an adaptive plan, progressions and live sessions. In closed testing on Google Play.
-
-**Stack:** Claude API · Expo · React Native · TypeScript · Next.js · Supabase
-
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/rize-mobile">Repository</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.miralab.ar/es">Studio</a>
-
 ### Proshop
 
 <div align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/proshop">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/miralab-ar/proshop">
     <img src="public/proshop-og.jpg" alt="Proshop — tech e-commerce" width="800" />
   </a>
 </div>
@@ -123,7 +137,7 @@ Calisthenics app with an **AI coach** on the Claude API: opens straight into tod
 
 **Stack:** Next.js · TypeScript · E-commerce
 
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/proshop">Repository</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.miralab.ar/es">Studio</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/miralab-ar/proshop">Repository</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.miralab.ar/es">Studio</a>
 
 <div align="center">
 
