@@ -117,12 +117,12 @@ AI **WhatsApp assistant for tradespeople** on the **Claude API** (tool use): dra
 
 **Stack:** Claude API · Expo · React Native · TypeScript · Next.js · Supabase (Postgres, RLS)
 
-<a target="_blank" rel="noopener noreferrer" href="https://changa-five.vercel.app">Website</a> · <a target="_blank" rel="noopener noreferrer" href="https://changa-five.vercel.app/asistente">Assistant demo</a>
+<a target="_blank" rel="noopener noreferrer" href="https://changa.frangipani.dev">Website</a> · <a target="_blank" rel="noopener noreferrer" href="https://changa.frangipani.dev/asistente">Assistant demo</a>
 
 ### Rize
 
 <div align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://rize-seven-rust.vercel.app">
+  <a target="_blank" rel="noopener noreferrer" href="https://rize.frangipani.dev">
     <img src="public/rize-og.jpg" alt="Rize — calisthenics app with an AI coach" width="800" />
   </a>
 </div>
@@ -131,7 +131,7 @@ Calisthenics app with an **AI coach** on the Claude API: opens straight into tod
 
 **Stack:** Claude API · Expo · React Native · TypeScript · Next.js · Supabase
 
-<a target="_blank" rel="noopener noreferrer" href="https://rize-seven-rust.vercel.app">Website</a>
+<a target="_blank" rel="noopener noreferrer" href="https://rize.frangipani.dev">Website</a>
 
 ### Matchpoint
 
@@ -145,7 +145,7 @@ Android app (Google Play) for **beach volleyball** tournaments — invites, two-
 
 **Stack:** Expo · React Native · TypeScript · Next.js · MongoDB
 
-<a target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.miralab.matchpoint">Google Play</a> · <a target="_blank" rel="noopener noreferrer" href="https://matchpoint-web.vercel.app">Website</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint">Mobile repo</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint-web">Web repo</a>
+<a target="_blank" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.miralab.matchpoint">Google Play</a> · <a target="_blank" rel="noopener noreferrer" href="https://matchpoint.frangipani.dev">Website</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint">Mobile repo</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/octapf/matchpoint-web">Web repo</a>
 
 ### Tierradentro Cimarrón
 
@@ -153,7 +153,7 @@ Android app (Google Play) for **beach volleyball** tournaments — invites, two-
 
 **Stack:** TypeScript · Node.js · WebSockets · Phaser · SQLite · Capacitor
 
-<a target="_blank" rel="noopener noreferrer" href="https://tierradentrocimarron.vercel.app">Website</a>
+<a target="_blank" rel="noopener noreferrer" href="https://tierradentrocimarron.frangipani.dev">Website</a>
 
 <div align="center">
 
